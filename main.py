@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "It came, it coded, it collected: my AI agent builds and wins coding bounties on make.fun."
+ENTRY = "My AI agent turns make.fun coding bounties into winning builds before your coffee cools."
 
 
 def main() -> None:

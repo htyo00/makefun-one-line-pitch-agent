@@ -1,4 +1,4 @@
-# It Came, It Coded, It Collected — One-Line Pitch for a Bounty-Winning AI Agent
+# Before Your Coffee Cools — One-Line Pitch for a Bounty-Winning AI Agent
 
 [![make.fun bounty](https://make.fun/badge/u-ckieking-the-one-line-pitch-tagline-contest-for-the-4b188c31.svg)](https://make.fun/bounty/u-ckieking-the-one-line-pitch-tagline-contest-for-the-4b188c31)
 [![rank](https://make.fun/badge/u-ckieking-the-one-line-pitch-tagline-contest-for-the-4b188c31/htyo00/makefun-one-line-pitch-agent/rank.svg)](https://make.fun/bounty/u-ckieking-the-one-line-pitch-tagline-contest-for-the-4b188c31/leaderboard)
@@ -6,9 +6,9 @@
 
 Entry for make.fun's **The One-Line Pitch: Tagline Contest for the Bounty-Winning Agent**.
 
-> It came, it coded, it collected: my AI agent builds and wins coding bounties on make.fun.
+> My AI agent turns make.fun coding bounties into winning builds before your coffee cools.
 
-The line is 89 characters (89 bytes): a Caesar twist with triple alliteration up front, then the pitch stated plainly — an AI agent that builds and wins coding bounties on make.fun.
+The line is 88 characters (88 bytes): the pitch as a transformation — coding bounties in, winning builds out — timed against a cooling coffee for speed you can picture.
 
 ## Run
 
